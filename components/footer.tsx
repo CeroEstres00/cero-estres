@@ -3,10 +3,10 @@ import Image from "next/image"
 import Link from "next/link"
 
 const quickLinks = [
-  { href: "#inicio", label: "Inicio" },
-  { href: "#servicios", label: "Servicios" },
-  { href: "#nosotros", label: "Nosotros" },
-  { href: "#proceso", label: "Proceso" },
+  { href: "/#inicio", label: "Inicio" },
+  { href: "/#servicios", label: "Servicios" },
+  { href: "/#nosotros", label: "Nosotros" },
+  { href: "/#proceso", label: "Proceso" },
 ]
 
 const socialLinks = [
@@ -91,6 +91,11 @@ export function Footer() {
               ))}
             </div>
 
+            <h3 className="text-lg font-semibold mb-4">Legal</h3>
+            <Link href="/politica-de-privacidad" className="text-white/70 hover:text-secondary transition-colors text-sm">
+              Política de Privacidad
+            </Link>
+
 
           </div>
         </div>
@@ -101,6 +106,11 @@ export function Footer() {
         <div className="container mx-auto px-4 py-6">
           <p className="text-center text-white/60 text-sm">
             &copy; {new Date().getFullYear()} Ceroestrés Financiero. Todos los derechos reservados.
+          </p>
+          <p className="text-center text-sm mt-2">
+            <Link href="/politica-de-privacidad" className="text-white/70 hover:text-secondary underline underline-offset-4 transition-colors">
+              Política de Privacidad y Tratamiento de Datos Personales
+            </Link>
           </p>
         </div>
       </div>
